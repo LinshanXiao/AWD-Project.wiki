@@ -10,17 +10,12 @@ Disrupt other group members' environments
 
 ✅ Correct Workflow for Database Setup
 Please use the following commands when working with the database:
-
-
-# Apply all existing migrations to your local database
-flask db upgrade
-
-# Run the Flask development server
-flask run
+* flask db upgrade  
+* flask run
 
 If you ever need to create a new migration after updating your models, use:
-flask db migrate -m "Describe your change"
-flask db upgrade
+* flask db migrate -m "Describe your change"
+* flask db upgrade
 
 💡 Tip
 If you're unsure about the current database state, just delete your local app.db file (or similar), and run:
